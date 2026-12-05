@@ -6,5 +6,6 @@ class First {
         // System.out.println(a+b);
         // String type = a > 0 ? "Positive" : "Negative";
         // System.out.println(type);
+        System.out.println("GitHub practice");
     }
 }
